@@ -1,3 +1,2 @@
 mountpoints:
-  /:
-    url: "https://drive.google.com/drive/folders/1nrCQU26uFK6L8tzIANXmtNjld-em7epH?usp=drive_link"
+  /: "https://drive.google.com/drive/folders/1nrCQU26uFK6L8tzIANXmtNjld-em7epH?usp=drive_link"
